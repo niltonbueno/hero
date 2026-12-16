@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas>
+    <Texture>sprites/WALK</Texture>
+    <Regions>
+        <Region name="heroWalk-1" x="0" y="0" width="112" height="96" />
+        <Region name="heroWalk-2" x="112" y="0" width="112" height="96" />
+        <Region name="heroWalk-3" x="224" y="0" width="112" height="96" />
+        <Region name="heroWalk-4" x="336" y="0" width="112" height="96" />
+        <Region name="heroWalk-5" x="448" y="0" width="112" height="96" />
+        <Region name="heroWalk-6" x="560" y="0" width="112" height="96" />
+        <Region name="heroWalk-7" x="672" y="0" width="112" height="96" />
+        <Region name="heroWalk-8" x="784" y="0" width="112" height="96" />
+        
+    </Regions>
+    <Animations>
+        <Animation name="hero_walk" delay="200">
+            <Frame region="heroWalk-1" />
+            <Frame region="heroWalk-2" />
+            <Frame region="heroWalk-3" />
+            <Frame region="heroWalk-4" />
+            <Frame region="heroWalk-5" />
+            <Frame region="heroWalk-6" />
+            <Frame region="heroWalk-7" />
+            <Frame region="heroWalk-8" />
+        </Animation>
+        
+    </Animations>
+</TextureAtlas>

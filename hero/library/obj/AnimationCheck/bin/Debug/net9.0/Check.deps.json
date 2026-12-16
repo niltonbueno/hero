@@ -1,0 +1,66 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Check/1.0.0": {
+        "dependencies": {
+          "library": "1.0.0.0",
+          "MonoGame.Framework": "3.8.6.1"
+        },
+        "runtime": {
+          "Check.dll": {}
+        }
+      },
+      "library/1.0.0.0": {
+        "runtime": {
+          "library.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "MonoGame.Framework/3.8.6.1": {
+        "runtime": {
+          "MonoGame.Framework.dll": {
+            "assemblyVersion": "3.8.6.1",
+            "fileVersion": "3.8.6.1"
+          }
+        }
+      },
+      "NVorbis/0.10.4.0": {
+        "runtime": {
+          "NVorbis.dll": {
+            "assemblyVersion": "0.10.4.0",
+            "fileVersion": "0.10.4.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Check/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "library/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "MonoGame.Framework/3.8.6.1": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "NVorbis/0.10.4.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
